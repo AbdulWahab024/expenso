@@ -21,11 +21,10 @@ Whether you're budgeting for the month, tracking daily coffee runs, or planning 
 ---
 
 ## 🎥 Demo
-
 <div align="center">
-
+  
   ![App Demo](assets/expenso.gif)
-
+  
 </div>
 
 ---
